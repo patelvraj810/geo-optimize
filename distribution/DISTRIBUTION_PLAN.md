@@ -1,244 +1,235 @@
-# GEO Tool Distribution Plan
-**Revenue Play: Play A — GEO Tool**
-**Created:** 2026-04-08
-**Owner:** Lucas (Outreach)
+# GEO Tool — Distribution Plan
+**Tool:** GEO (Generative Engine Optimization) — helps businesses appear in ChatGPT/Claude/Perplexity answers  
+**Target:** Businesses wanting to increase AI-answer visibility  
+**Play Type:** Play A (Revenue) + Play C (Community) hybrid  
+**Score:** 22 | **Status:** Ready for distribution
 
 ---
 
-## 1. Target Audience
+## 1. Target Channels
 
-**Primary:** Side project founders, indie hackers, solo SaaS builders who want their brand/products to appear more in AI-generated answers (ChatGPT, Gemini, Perplexity).
+### Primary: Reddit (Play C — Community)
+- **r/SideProject** — launch day post: "I built a GEO tool in X days, here's what happened"
+- **r/entrepreneur** — answer "how do I get my business in AI search results" threads
+- **r/smallbusiness** — same angle, problem-first replies
+- **r/marketing** — organic conversations about AI SEO
+- **r/seo** — professionals asking about "AI search optimization"
+- **r/LocalLLaMA** — technical audience interested in AI tooling
 
-**Secondary:** Content marketers, SEO professionals, small agency owners.
+**Rule from STRATEGY.md:** 80% value, 20% promotion. Never drop bare links. Always answer the question first.
 
-**Pain points to lead with:**
-- "My brand doesn't show up when people ask AI about my niche"
-- "I have no idea if ChatGPT knows my product exists"
-- "SEO isn't enough anymore — AI search is eating traffic"
+### Secondary: X/Twitter
+- Post real numbers: "Built X in N days. Here's what happened."
+- No hype. Specific metrics only.
+- Post when first Stripe payment arrives.
 
----
+### Tertiary: Indie Hackers
+- Build-in public thread with real numbers
+- Launch day post
 
-## 2. Channel Strategy
-
-### Channel 1: r/SideProject
-
-**Why:** High concentration of builders launching products who care about traffic and visibility. Warm audience for GEO concept.
-
-**Approach:** Organic posts that tell a problem story first. No direct pitch. Tool mention + disclosure at the end.
-
-**Content Cadence:**
-- 1 launch/showcase post (Week 1)
-- 2 engagement/value posts (Weeks 2, 4)
-- 1 case study/results post (Week 3)
-
-**Post Rules:**
-- Value first (explain GEO concept, share a tactic)
-- Mention the tool naturally at the end
-- Disclose: "Built by Vraj Patel" or similar
-- No spam, no low-effort "check out my tool" posts
-- Engage in comments for 48hrs minimum after posting
-
-**Sample Post Frameworks:**
-
-```
-[Post Type A: Problem-Led Insight]
-Title: "I analyzed 20 SaaS products in ChatGPT — here's what separates the ones AI talks about from the ones it ignores"
-
-Body: Share 2-3 concrete observations about what makes brands visible to AI.
-End with: "I built a free tool that does this analysis automatically →
-[tool]. Full disclosure: I built it (Vraj Patel)."
-```
-
-```
-[Post Type B: GEO Explainer]
-Title: "SEO is dead. GEO (Generative Engine Optimization) is the new play — here's the 2026 playbook"
-
-Body: Breakdown of GEO vs SEO, why it matters now, practical tips.
-End with: "I made a tool that audits your GEO score → [tool]. By Vraj."
-```
-
-```
-[Post Type C: Quick Win Tutorial]
-Title: "3 signals AI uses to decide if your brand deserves a mention"
-
-Body: Concise list with explanations. Actionable, no fluff.
-End with: "I wrapped these into a free analyzer → [tool]. Vraj built it."
-```
-
-**Subreddit Rules Checklist:**
-- No affiliate links
-- No repeated posting (spread across weeks)
-- No promotional spam
+### Cold Outreach (Lucas's Domain)
+- Target: Businesses actively asking "why isn't my brand in ChatGPT results"
+- Research: Reddit threads, LinkedIn posts, forum questions
+- Sequences: Email + follow-up (see Section 3)
 
 ---
 
-### Channel 2: Indie Hackers
+## 2. Target Audience
 
-**Why:** Builders actively shipping products. They care about distribution, traffic, and visibility. GEO is a genuinely new angle most haven't touched.
-
-**Approach:** Show up in discussions where GEO is relevant (traffic, SEO, AI tools, distribution). Share insights, link to tool in profile. Occasional standalone posts.
-
-**Content Cadence:**
-- Profile bio + website link (setup immediately)
-- 3-5 thoughtful comment contributions per week in relevant threads
-- 1 showcase/launch post
-- 1 "what I learned" retrospective post
-
-**Comment Strategy:**
-- Find threads on: AI tools, SEO, traffic growth, distribution, "how did you get your first users"
-- Add genuine insight, then naturally mention the tool if relevant
-- Never drop links without context
-
-**Sample IH Comment:**
-```
-"I've been diving deep into GEO (Generative Engine Optimization) — making your brand show up in ChatGPT/Gemini answers.
-
-The biggest mistake I see: people optimize for backlinks but ignore citation signals and content structure that AI actually reads.
-
-I built a free analyzer that scores your brand on the same signals AI models use →
-[tool link]. Disclosure: I'm the builder (Vraj)."
-```
-
-**Sample Indie Hackers Post:**
-```
-[Title] "I analyzed my side project against 30 competitors in ChatGPT — the results surprised me"
-
-[Body] Walk through the methodology, findings, what surprised you, what you fixed.
-End with tool link + disclosure.
-```
+| Persona | Pain Point | Where to Find Them |
+|---------|------------|-------------------|
+| **Small business owner** | "My competitors show up in ChatGPT but I don't" | r/smallbusiness, r/entrepreneur |
+| **Marketing manager / SEO pro** | Clients asking about AI search, no good tools exist | r/seo, r/marketing, LinkedIn |
+| **E-commerce brand owner** | Losing traffic to AI recommendation engines | r/ecommerce, r/dropshipping |
+| **Local service business** | Doesn't understand AI visibility | Google searches, local FB groups |
+| **B2B SaaS founder** | Wants to be cited as a source in AI answers | r/SaaS, Indie Hackers |
 
 ---
 
-### Channel 3: X (Twitter)
+## 3. Outreach Sequences
 
-**Why:** Real-time distribution channel. GEO is a timely topic. Thread format works well for sharing insights that drive profile visits and tool clicks.
+### Sequence A — Reddit Community (Play C)
+**Goal:** Drop value into existing conversations, build presence
 
-**Approach:** Thread-based insight sharing. Profile pinned tweet. Engage with AI/SEO/marketing accounts.
+1. **Find threads** using:
+   - `"why is my business not showing up in ChatGPT"`
+   - `"how to appear in AI search results"`
+   - `"does anyone know a tool for GEO"`
+   - `"SEO for AI search"`
 
-**Content Cadence:**
-- 3 threads per week (tues, thurs, sat preferred)
-- 5-10 engagement replies per day to relevant accounts
-- Profile link always in bio
+2. **Reply template (value-first):**
+   ```
+   [Answer the question directly — 150-200 words of genuine insight]
 
-**Thread Frameworks:**
+   There's a new category called GEO (Generative Engine Optimization)
+   that's starting to solve this. Full disclosure — I built a tool called
+   GEO Tool (link) that helps businesses analyze their AI visibility.
+   Happy to answer questions about how it works.
+   ```
 
+3. **Launch day post (r/SideProject):**
+   ```
+   Title: "Show HN: GEO Tool — see how visible your brand is in ChatGPT/Claude answers"
+
+   Body: What you built, how long, what happened day 1, real numbers.
+   ```
+
+### Sequence B — Cold Email (5-touch)
+**Target:** Marketing managers, SEO professionals, business owners
+
+**Email 1 — Cold (Day 0)**
 ```
-[Thread A: GEO Tips Thread]
-Tweet 1: "SEO is so 2023. Here's the GEO playbook for 2026 🧵"
-Tweets 2-6: Individual tips, each a standalone takeaway
-Tweet 7: "I made a tool that scores your GEO automatically → [link]. Built by @vraj"
-```
+Subject: Is [Brand] showing up in ChatGPT searches?
 
-```
-[Thread B: AI Visibility Audit Thread]
-Tweet 1: "I tested 10 side projects in ChatGPT to see which ones AI actually knows about. Here's what I found 🧵"
-Tweets 2-n: Findings, patterns, surprises
-Final tweet: "Run your own GEO analysis → [link]. Vraj (@vraj)"
-```
+Hi [First Name],
 
-```
-[Thread C: Hot Take + Value Thread]
-Tweet 1: "Unpopular take: backlinks matter less than citation signals in 2026"
-Tweets 2-5: Build the case with examples
-Final: "Free GEO analyzer → [link]. I'm @vraj, built it."
-```
+I noticed [Brand] has a strong web presence, but I wanted to check —
+are you showing up when people ask AI tools about [industry]?
 
-**X-Specific Rules:**
-- Never reply-spam or auto-DM
-- Engage authentically — quote tweets, reply with value
-- Don't over-post; 3 threads/week max to avoid algorithm penalty
+Generative Engine Optimization (GEO) is the new SEO. We built a free
+analysis tool that tells you exactly how visible you are in ChatGPT,
+Claude, and Perplexity right now.
 
----
+Get a free instant analysis → [link]
 
-## 3. Outreach Sequence Templates
-
-### Cold Outreach Sequence (Email/DM — for potential partnerships or collabs)
-
-**Touch 1 — Initial Contact**
-```
-Subject: Quick GEO question
-
-Hi [Name],
-
-I've been following your work on [topic] and it's genuinely useful.
-
-Quick question: do you know whether your brand shows up when people ask AI tools about your space?
-
-I built a free analyzer that scores your GEO visibility →
-[link]. Would love your honest feedback.
+If this isn't relevant, no worries — happy to share what we found for
+your competitors instead.
 
 — Vraj
 ```
 
-**Touch 2 — Follow-up (5 days later)**
+**Email 2 — Follow-up (Day 3)**
 ```
-Subject: Just this
+Subject: Re: Is [Brand] showing up in ChatGPT searches?
 
-Bump on my last note — one thing I'd add:
+Hi [First Name],
 
-Most builders optimize for Google but AI search is already eating that traffic.
-GEO score is the new SEO score.
+Following up — did you get a chance to run the analysis?
 
-Analyzer still free → [link]
+Worth noting: businesses that appear in AI answers see a meaningful
+shift in inbound leads. It's the early-mover window before everyone
+optimizes for this.
 
-— Vraj
+Free 2-minute analysis → [link]
+
+Vraj
 ```
 
-**Touch 3 — Breakup (10 days later)**
+**Email 3 — Social proof (Day 7)**
 ```
-Subject: Last one
+Subject: What we found for [Competitor]
 
-Fair if this isn't relevant — deleting my own outreach feels wrong.
+Hi [First Name],
 
-If you ever want a GEO audit for [their product], you know where to find it.
+Quick one — we ran a GEO analysis on [Competitor] (your main competitor
+based on your site) and found they score [X]/100 on AI visibility.
+
+Their biggest gap: [1-sentence insight].
+
+If you want the same breakdown for [Brand], it's free → [link]
+
+Vraj
+```
+
+**Email 4 — Breakup (Day 14)**
+```
+Subject: Last one — free GEO analysis for [Brand]
+
+Hi [First Name],
+
+One last try. I've been wanting to send you a free AI visibility report
+for [Brand] — takes 2 minutes, no signup required.
+
+If you're not thinking about this yet, fair. But your competitors might be.
+
 → [link]
 
+Vraj
+```
+
+**Email 5 — Re-engagement (Day 30, if opened but no reply)**
+```
+Subject: One year from now
+
+Hi [First Name],
+
+In 12 months, every business owner will be asking "why am I not in AI
+search results?" You can either figure it out now or pay 3x more to
+catch up later.
+
+Free GEO audit → [link]
+
+No pitch. Just data.
+
+Vraj
+```
+
+### Sequence C — LinkedIn DM (for SEO/marketing pros)
+```
+Hi [Name],
+
+Noticed you're in the [industry] space — are you thinking about GEO yet?
+
+It's essentially SEO for AI search results. Most businesses have zero
+visibility in ChatGPT/Claude right now. We built a tool to change that.
+
+Worth a 15-min call to show you how it works?
+
 — Vraj
 ```
 
-### Reddit Warm Outreach (commenting without spamming)
+---
 
-- Find posts asking about: "how to get more traffic", "does ChatGPT know my product", "AI SEO", " GEO"
-- Reply with genuine value, mention tool if directly relevant
-- Never DM the poster unless they explicitly ask
+## 4. Distribution Rules (from STRATEGY.md)
+
+- ✅ Post once on r/SideProject on launch day
+- ✅ Post on Indie Hackers: build-in-public thread with real numbers
+- ✅ Reddit: 80% value, 20% promotion, never bare links
+- ✅ X: real numbers only, no hype
+- ✅ If $0 revenue after 24h → harder outreach (find 5 specific Reddit threads)
+- ✅ If revenue > $0 → double down
 
 ---
 
-## 4. Execution Calendar
+## 5. Launch Checklist
 
-| Week | r/SideProject | Indie Hackers | X |
-|------|--------------|---------------|---|
-| Week 1 | Launch/showcase post | Setup profile + first comment contributions | 3 threads |
-| Week 2 | Value post (GEO explainer) | 5+ comment contributions | 3 threads |
-| Week 3 | Case study/results post | Engage in traffic/SEO threads | 3 threads |
-| Week 4 | Engagement-focused post | Thread + IH post | 3 threads |
-
----
-
-## 5. Key Metrics to Track
-
-- Posts published per channel
-- Comments/engagement per post
-- Click-throughs to tool (UTM-tagged links)
-- New sign-ups attributed to each channel
-- Follow-up sequences sent
+- [ ] Launch day: Reddit r/SideProject post
+- [ ] Launch day: Indie Hackers build-in-public thread
+- [ ] Launch day: X/Twitter post with real numbers
+- [ ] Identify 10 Reddit threads with the exact pain signal, reply with value-first approach
+- [ ] Cold email list: 50 SEO pros / marketing managers
+- [ ] Set up outreach log → `outreach/log.json` (contact, date, status, follow_up)
+- [ ] Set up Stripe live keys (switch from test mode before first real customer)
+- [ ] Post to #completed on Discord when distribution is live
 
 ---
 
-## 6. Disclosure Reminder (Non-Negotiable)
+## 6. Outreach Log Template
 
-All posts and comments must include one of:
-- "Built by Vraj Patel"
-- "I'm Vraj — I built this"
-- "Disclosure: I built the tool linked above"
-
-No undisclosed promotions. No spam. No misleading framing.
+```json
+[
+  {
+    "contact": "name@company.com",
+    "channel": "email",
+    "date": "2026-04-10",
+    "status": "sent",
+    "response": null,
+    "follow_up": "2026-04-13"
+  }
+]
+```
 
 ---
 
-## 7. Content Assets Needed
+## 7. Key Pain Points to Reference in All Outreach
 
-- [ ] GEO explainer graphic (for X/social)
-- [ ] Tool landing page URL (finalize before posting)
-- [ ] UTM-tagged links for each channel
-- [ ] ICP-friendly copy for cold outreach
+1. "I Googled my business and saw nothing about it in ChatGPT"
+2. "Our competitors are showing up in AI answers but we're not"
+3. "We have great content but AI tools don't cite us"
+4. "AI search is taking over — we need to be there"
+5. "I don't understand how to optimize for AI search"
+
+---
+
+**Owner:** Lucas 🐺  
+**Next Step:** Execute Sequences A, B, and C once the tool is live/deployed.

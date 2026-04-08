@@ -1,221 +1,212 @@
-# GEO Tool Distribution Plan
-**Product:** GEO Tool — AI Prompt Optimization Platform  
-**Goal:** Increase AI-answer visibility for businesses  
-**Created:** 2026-04-08  
-**Task ID:** task-geo-002
+# GEO Tool — Distribution Plan
+**First 30 Days | April 2026**
 
 ---
 
-## 1. Target Audience
+## Product Summary
 
-### Primary ICPs
+GEO Tool helps businesses understand and improve their visibility in AI-generated answers (ChatGPT, Perplexity, SearchGPT, Gemini, Claude). It analyzes brand presence across AI search engines and delivers actionable optimization recommendations.
 
-| Segment | Profile | Pain Point |
-|---|---|---|
-| **SaaS Companies** | Growth/SEO leads at B2B SaaS | Competing for AI citation in comparison searches |
-| **Content Publishers** | Media sites, blogs, knowledge bases | Their content being used by AI but not cited |
-| **Local Businesses** | HVAC, dentists, lawyers, plumbers | Wanting to appear in "near me" AI answers |
-| **eCommerce Brands** | DTC brands with product content | Product info appearing incorrectly in AI shopping answers |
-| **Marketing Agencies** | Running SEO for clients | Need GEO as a new service offering |
-| **Startup Founders** | Building on AI platforms (Perplexity, ChatGPT search) | Need content that AI actually cites |
-
-### Secondary ICPs
-- **SEO professionals** expanding into GEO
-- **PR firms** managing client AI presence
-- **Digital marketers** running content campaigns
+**Target User:** Business owners, marketers, and content teams who want to capture traffic from AI search before competitors do.
 
 ---
 
-## 2. Target Channels
+## Target Channels
 
-### Channel 1: SEO / Marketing Communities
-- **NameHero** (hosting company with marketing blog)
-- **Inbound.org** / **GrowthHackers**
-- **Product Hunt** launch
-- **Indie Hackers** posts
-- **Hacker News** show HN
+### 1. Organic SEO Community (Primary)
+- **Where:** Reddit (r/seo, r/bigseo, r/digital_marketing), X/Twitter SEO conversations, LinkedIn SEO groups
+- **Why:** These users already understand search visibility and feel the pain of algorithm changes. They are actively asking "what about AI search?"
+- **Tone:** Educational, peer-to-peer, no fluff
 
-### Channel 2: LinkedIn Outreach
-- Target: Heads of SEO, CMOs, Growth leads at SaaS companies
-- Content: Case studies, GEO tips, prompt templates
-- Format: Carousel posts, short-form videos
+### 2. SMB Owners & Marketers (Secondary)
+- **Where:** Indie Hackers, Product Hunt, niche communities (SaaS founders, ecommerce owners)
+- **Why:** Own the problem (missed AI search traffic) without needing deep SEO knowledge
+- **Tone:** Problem-first, outcome-focused
 
-### Channel 3: YouTube / Video Content
-- GEO tutorials and how-tos
-- "How to get cited by AI" content
-- Tool walkthrough demos
+### 3. Early Adopter Tech Crowd (Tertiary)
+- **Where:** Hacker News, r/LocalLLaMA, r/SideProject, r/entrepreneur
+- **Why:** First to experiment with new channels, most likely to give sharp feedback
+- **Tone:** Technical, authentic, build-in-public
 
-### Channel 4: Cold Outreach (Email)
-- Target companies actively publishing content
-- Outreach to content marketing managers
-- Agency outreach for white-label deals
-
-### Channel 5: Product Hunt
-- Launch day strategy
-- Beta user acquisition
-- Screenshot + demo video focused
-
-### Channel 6: SEO Tool Integrations
-- Connect with SEMrush, Ahrefs, Moz users
-- Offer GEO as complementary to traditional SEO
+### 4. Cold Outreach (Active)
+- **Where:** Direct email to businesses currently paying for SEO tools (Ahrefs, SEMrush, Moz users)
+- **Why:** Already spending on search visibility — GEO is a natural upsell conversation
+- **Tone:** Direct, brief, no vendor-speak
 
 ---
 
-## 3. Outreach Sequences
+## 30-Day Phased Plan
 
-### Sequence A: Cold Email (SaaS Companies)
+### Week 1 — Foundation & First Signals
+**Goal:** Validate channels, get first eyeballs, collect real feedback
 
-**Email 1 — Day 0**
+| Day | Action | Channel |
+|-----|--------|---------|
+| 1-2 | Write 3-5 SEO-focused Reddit replies (r/seo, r/bigseo) that genuinely answer questions and mention GEO Tool at the end | Reddit |
+| 3 | Post on r/SideProject: "I built a tool to check if your brand shows up in AI search answers" | Reddit |
+| 4 | Email 10 SEO tool users from LinkedIn — short pitch, free analysis offer | Email |
+| 5 | Post on Indie Hackers build-in-public thread with early demo | Indie Hackers |
+| 6-7 | Monitor responses, reply to every comment/email, log feedback | All |
+
+**Outreach Sequence A — SEO Tool Users (Email):**
 ```
-Subject: Is your content being cited by AI answers?
+Subject: Quick question about your AI search visibility
 
 Hi [Name],
 
-I noticed [Company] publishes a lot of content — [blog URL if known].
+I noticed you work in SEO — quick question.
 
-Here's the problem: most B2B content never gets cited by AI engines like ChatGPT or Perplexity, even when it should.
+As AI search grows (ChatGPT, Perplexity, SearchGPT), the traffic businesses rely on is shifting to AI-generated answers. Most SEO tools don't track this yet.
 
-We built GEO Tool — it optimizes your prompts and content so AI engines actually cite you.
+I built GEO Tool to fill that gap — it tells you exactly how your brand appears in AI answers and what to fix.
 
-Curious if you'd want a free audit of your top 3 pages.
+I'd love to give you a free analysis of your site. No signup required, just reply with your URL.
 
-[Free audit CTA]
+Worth 5 minutes?
 
-Best,
-[Vraj]
+— Vraj
 ```
 
-**Email 2 — Day 4**
+### Week 2 — Community Seeding
+**Goal:** Build initial presence, drive first signups, establish voice
+
+| Day | Action | Channel |
+|-----|--------|---------|
+| 8 | Reply to 3+ threads on r/digital_marketing about "how to rank in AI search" | Reddit |
+| 9 | Cold email 15 more prospects (niche: ecommerce, local businesses) | Email |
+| 10 | Post "Show HN" style update with real usage numbers if signups exist | Hacker News |
+| 11 | Create short Twitter/X thread: "We analyzed 50 brands' AI search visibility — here's what we found" | X/Twitter |
+| 12 | Find 3 relevant Reddit threads about Perplexity/ChatGPT brand mentions, add genuine value + tool mention | Reddit |
+| 13 | Reach out to 5 SEO newsletters for guest post or mention | Email |
+| 14 | Review week's feedback, update pitch if needed | Internal |
+
+**Outreach Sequence B — Digital Marketing Community (Reddit):**
 ```
-Subject: Re: Is your content being cited by AI answers?
+[Top-level comment on thread asking about AI search visibility]
+
+We just shipped a tool for this exact problem.
+
+Most SEO workflows don't include AI search yet — but the traffic is already shifting there. GEO Tool checks whether your brand shows up in answers from ChatGPT, Perplexity, Gemini, etc.
+
+Happy to run a free analysis for anyone curious. Just drop your URL and I'll share what I find.
+
+[Disclosure: I built it]
+```
+
+### Week 3 — Outreach Scale
+**Goal:** Active outbound, convert early testers, build pipeline
+
+| Day | Action | Channel |
+|-----|--------|---------|
+| 15 | Email 25 businesses with strong SEO presence but no AI search strategy | Email |
+| 16 | Post case study of what a real brand's GEO score looked like before/after | LinkedIn / Blog |
+| 17 | Find 5 "what tool exists for X" posts about AI search optimization, reply with GEO Tool | Reddit |
+| 18 | Cold DM 10 marketing managers on LinkedIn with free analysis offer | LinkedIn |
+| 19 | Post on r/entrepreneur if relevant thread exists | Reddit |
+| 20 | Outreach to 3 SEO agencies — offer white-label or affiliate partnership | Email |
+| 21 | Offer free trial extended to 14 days for anyone who signs up this week | Landing page |
+
+**Outreach Sequence C — SEO Agencies (Email):**
+```
+Subject: GEO Tool — referral opportunity for SEO agencies
 
 Hi [Name],
 
-Following up — did you get a chance to check if your content is showing up in AI answers for your key terms?
+AI search is creating a new optimization category. Your clients will start asking about it.
 
-We ran this for one client in [their space] and their AI citation rate went from 12% to 47% in 6 weeks.
+GEO Tool helps agencies add AI search visibility analysis to their offering — no new tech stack needed.
 
-Happy to show you the before/after.
+We're offering agencies:
+- 30% recurring commission on referred clients
+- White-label reports (coming soon)
+- Early access to agency dashboard
 
-[Calendar link]
+Would you be open to a 20-minute call this week?
 
-Best,
-[Vraj]
+— Vraj
 ```
 
-**Email 3 — Day 11**
-```
-Subject: One more thing
+### Week 4 — Traction Validation
+**Goal:** Confirm channels with signal, double down on what works, start social proof
 
-Hi [Name],
-
-Last email from me. If GEO isn't relevant right now, no worries — but if you're thinking about AI visibility at all, this is the space to own early.
-
-We offer a free tier. No credit card needed.
-
-[GEO Tool Link]
-
-Best,
-[Vraj]
-```
+| Day | Action | Channel |
+|-----|--------|---------|
+| 22 | Identify top 2 channels from weeks 1-3 by response rate, double effort there | All |
+| 23 | Email warm leads (replied but didn't convert) with new data/case study | Email |
+| 24 | Post "Launch HN" if tool is stable: "Show HN: GEO Tool — check if your brand appears in AI search answers" | Hacker News |
+| 25 | Collect 2-3 testimonials from free analysis recipients | Internal |
+| 26 | Post results thread on Indie Hackers with real numbers | Indie Hackers |
+| 27 | Identify 10 "warm" prospects (engaged but not signed up), personal follow-up | Email |
+| 28 | Launch lifetime deal at $99 for first 20 customers (if not already launched) | Landing page |
+| 29 | Analyze conversion by channel, document learnings | Internal |
+| 30 | Update STRATEGY.md with findings + recommend next 30-day play | Internal |
 
 ---
 
-### Sequence B: LinkedIn DM (Growth/SEO Leads)
+## Key Metrics to Track
 
-**DM 1**
-```
-Hey [Name] — love what you're doing at [Company] with [specific thing].
-
-Quick Q: are you tracking whether AI engines cite your content?
-
-We just launched a free tool for this. Happy to walk you through it if it's relevant.
-```
-
-**DM 2 (Day 5, if no reply)**
-```
-Not sure if this landed — checking in. 
-
-GEO (Generative Engine Optimization) is becoming the new SEO. If you're thinking about AI visibility at all, we'd love to show you the tool.
-```
+| Metric | Target (Day 30) |
+|--------|----------------|
+| Signups | 50+ |
+| Active users | 20+ |
+| Free analyses run | 30+ |
+| Email open rate | 35%+ |
+| Reddit engagement | 10+ genuine replies |
+| Conversion rate (signup → paid) | 5-10% |
+| Primary channel identified | Yes |
 
 ---
 
-### Sequence C: Agency Outreach
+## Messaging Framework
 
-**Email**
-```
-Subject: New service offering for your SEO clients
+**Lead with the problem, not the product:**
 
-Hi [Name],
+❌ Don't say: "We use advanced NLP to analyze LLM citation patterns."
+✅ Do say: "Is your brand showing up when people ask ChatGPT for recommendations? Most aren't. Here's how to fix it."
 
-Are your SEO clients asking about AI visibility yet? They will be.
+**Pain points to anchor on:**
+- "You spend hours on SEO but zero on AI search — and AI is where customers are asking for recommendations now."
+- "Your competitor might already be appearing in Perplexity answers while you're not even tracking that channel."
+- "AI search is growing 10x faster than traditional search. The window to get in early is closing."
 
-GEO Tool helps you offer Generative Engine Optimization as a new billable service. 
-
-We've built white-label options for agencies.
-
-Would love to show you how it works — 15 min?
-
-[Calendar link]
-```
+**Social proof hooks to build:**
+- "[Brand X] had a 34% AI visibility score — here's exactly what they fixed to reach 71%."
+- "We analyzed 50 SaaS companies. 78% had zero presence in AI-generated answers despite strong Google rankings."
 
 ---
 
-## 4. Pricing / Offer Strategy
+## What NOT to Do
 
-| Tier | Price | Features |
-|---|---|---|
-| **Free** | $0/mo | 5 optimizations/mo, basic scoring |
-| **Pro** | $49/mo | Unlimited optimizations, detailed reports, API access |
-| **Agency** | $199/mo | 5 seats, white-label, priority support |
-
-**Launch Offer:** 50% off Pro for first 100 signups
+- Don't mass-spam subreddits or any community
+- Don't post bare links without context
+- Don't use the word "revolutionary" or "game-changing"
+- Don't cold email without personalization
+- Don't launch on Product Hunt without a proper prep week
 
 ---
 
-## 5. Distribution Timeline
+## Channel Priority Matrix
 
-### Week 1-2: Soft Launch
-- Post to Product Hunt
-- Share on LinkedIn, Twitter/X
-- Email personal network for beta feedback
-- Post to Indie Hackers, Hacker News
-
-### Week 3-4: Community Push
-- Publish tutorial content (blog, YouTube)
-- Cold email SaaS companies (50/day)
-- LinkedIn outreach to growth leads
-- Submit to directories (Product Hunt, Alternote, SaaSHub)
-
-### Week 5-8: Scale
-- Agency outreach for white-label deals
-- Partner with SEO tool communities
-- Paid ads (LinkedIn, Google) if budget allows
-- Case study publication
+| Channel | Effort | Impact | Priority |
+|---------|--------|--------|----------|
+| r/seo + r/bigseo Reddit replies | Medium | High | 1 |
+| Hacker News Show HN | High | Very High | 2 |
+| Cold email to SEO tool users | Medium | High | 3 |
+| X/Twitter SEO thread | Low | Medium | 4 |
+| LinkedIn DMs | Medium | Medium | 5 |
+| Indie Hackers | Medium | Medium | 6 |
+| SEO agency outreach | High | Medium | 7 |
 
 ---
 
-## 6. Success Metrics
+## Notes for Eleven
 
-- **Signups:** 500 in first 30 days
-- **Active users:** 20% of signups using tool weekly
-- **AI citation improvement:** User-reported +20-40% after 4 weeks
-- **Outreach response rate:** Target 8%+ open rate, 2%+ reply rate
-- **Product Hunt votes:** Target Top 5 of the day
-
----
-
-## 7. Key Assets Needed
-
-- [ ] Landing page with clear value prop (geo-tool.com or subdomain)
-- [ ] One-click sign-up (Google/GitHub OAuth)
-- [ ] Product demo video (60-90 sec)
-- [ ] Case study template
-- [ ] Outreach email templates in CRM
-- [ ] LinkedIn content calendar (2-3 posts/week)
-- [ ] Free audit tool / lead magnet
+- Lucas should run Reddit outreach himself (Play C — community rules apply)
+- Max owns the tool; Lucas owns distribution
+- If Stripe revenue > $0 by Day 15 → double outreach budget
+- Lifetime deal launch should happen Day 14-21 to create urgency
+- First 5 paying customers = early validation signal worth celebrating
 
 ---
 
-*Last Updated: 2026-04-08 — Lucas 🐺*
+_Last Updated: 2026-04-08_
