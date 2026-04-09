@@ -1,7 +1,34 @@
 import { createClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
 
+// Check if Supabase is properly configured
+function isSupabaseConfigured(): boolean {
+  return (
+    !!process.env.NEXT_PUBLIC_SUPABASE_URL &&
+    process.env.NEXT_PUBLIC_SUPABASE_URL !== "https://your-project.supabase.co" &&
+    !!process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY !== "your-anon-key"
+  );
+}
+
 export default async function ReportsPage() {
+  // Demo mode
+  if (!isSupabaseConfigured()) {
+    return (
+      <div className="p-8 space-y-6">
+        <div>
+          <h1 className="text-3xl font-bold">Reports</h1>
+          <p className="text-muted-foreground mt-1">
+            View and manage your past GEO analyses
+          </p>
+        </div>
+        <div className="text-center py-16 text-muted-foreground">
+          <p>No analyses yet. Run your first analysis from the dashboard.</p>
+        </div>
+      </div>
+    );
+  }
+
   const supabase = await createClient();
   const {
     data: { user },

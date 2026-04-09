@@ -2,7 +2,28 @@ import { createClient } from "@/lib/supabase/server";
 import { DashboardContent } from "@/components/dashboard/dashboard-content";
 import type { Analysis } from "@/types";
 
+// Check if Supabase is properly configured
+function isSupabaseConfigured(): boolean {
+  return (
+    !!process.env.NEXT_PUBLIC_SUPABASE_URL &&
+    process.env.NEXT_PUBLIC_SUPABASE_URL !== "https://your-project.supabase.co" &&
+    !!process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY !== "your-anon-key"
+  );
+}
+
 export default async function DashboardPage() {
+  // Demo mode when Supabase is not configured
+  if (!isSupabaseConfigured()) {
+    return (
+      <DashboardContent
+        analyses={[]}
+        monthlyUsage={0}
+        plan="free"
+      />
+    );
+  }
+
   const supabase = await createClient();
   const {
     data: { user },
