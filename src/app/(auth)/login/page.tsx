@@ -37,7 +37,7 @@ export default function LoginPage() {
     <Card>
       <CardHeader className="text-center">
         <CardTitle className="text-2xl">Sign In</CardTitle>
-        <CardDescription>Enter your credentials to access GEO Tool</CardDescription>
+        <CardDescription>Enter your credentials to access GEO Optimize</CardDescription>
       </CardHeader>
       <CardContent>
         <form onSubmit={handleLogin} className="space-y-4">

@@ -10,7 +10,7 @@ export default function HomePage() {
         <div className="container mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Zap className="h-6 w-6 text-primary" />
-            <span className="font-bold text-xl">GEO Tool</span>
+            <span className="font-bold text-xl">GEO Optimize</span>
           </div>
           <div className="flex items-center gap-4">
             <Link href="/login">
@@ -34,7 +34,7 @@ export default function HomePage() {
             Is Your Brand Visible in AI Search?
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
-            GEO Tool analyzes how your brand appears in AI-generated answers from ChatGPT, Gemini, Perplexity, and more — then tells you exactly how to improve.
+            GEO Optimize analyzes how your brand appears in AI-generated answers from ChatGPT, Gemini, Perplexity, and more — then tells you exactly how to improve.
           </p>
           <div className="flex items-center justify-center gap-4">
             <Link href="/signup">
@@ -101,7 +101,7 @@ export default function HomePage() {
       {/* Footer */}
       <footer className="border-t">
         <div className="container mx-auto px-6 py-8 flex items-center justify-between text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} GEO Tool</p>
+          <p>© {new Date().getFullYear()} GEO Optimize</p>
           <div className="flex items-center gap-6">
             <Link href="/login" className="hover:text-foreground">Sign In</Link>
             <Link href="/signup" className="hover:text-foreground">Sign Up</Link>

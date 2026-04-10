@@ -42,7 +42,7 @@ export function Sidebar({ email, fullName, plan }: SidebarProps) {
       <div className="p-6 border-b">
         <Link href="/dashboard" className="flex items-center gap-2">
           <Zap className="h-6 w-6 text-primary" />
-          <span className="font-bold text-lg">GEO Tool</span>
+          <span className="font-bold text-lg">GEO Optimize</span>
         </Link>
       </div>
 

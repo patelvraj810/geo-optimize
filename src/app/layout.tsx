@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "GEO Tool — Generative Engine Optimization",
+  title: "GEO Optimize — Generative Engine Optimization",
   description:
     "Analyze and improve your brand's visibility in AI-generated search results.",
 };

@@ -1,4 +1,5 @@
 import { createClient } from "@/lib/supabase/server";
+import { EnhancedDashboard } from "@/components/dashboard/enhanced-dashboard";
 import { DashboardContent } from "@/components/dashboard/dashboard-content";
 import type { Analysis } from "@/types";
 
@@ -57,7 +58,7 @@ export default async function DashboardPage() {
     .single();
 
   return (
-    <DashboardContent
+    <EnhancedDashboard
       analyses={(analyses as Analysis[]) || []}
       monthlyUsage={count || 0}
       plan={profile?.plan || "free"}

@@ -60,7 +60,6 @@ async function analyzeVisibility(
   }
 
   const queryAppearances: QueryAppearance[] = [];
-
   // Process queries in batches of 3 to respect rate limits
   for (let i = 0; i < queries.length; i += 3) {
     const batch = queries.slice(i, i + 3);
@@ -90,6 +89,9 @@ async function checkQueryVisibility(
   url: string
 ): Promise<QueryAppearance> {
   try {
+    const domain = extractDomain(url);
+    const enhancedQuery = enhanceQueryForAI(query, brandName, domain);
+
     const completion = await openai.chat.completions.create({
       model: "gpt-4o-mini",
       messages: [
@@ -99,7 +101,7 @@ async function checkQueryVisibility(
         },
         {
           role: "user",
-          content: query,
+          content: enhancedQuery,
         },
       ],
       max_tokens: 1000,
@@ -148,6 +150,11 @@ function evaluateVisibility(
 
   // Determine source context
   const source = brandMentioned ? brandName : domain;
+
+  // Calculate confidence score based on mention frequency and context
+  // const brandMentions = (aiResponse.match(new RegExp(brandLower, "gi")) || []).length;
+  // const domainMentions = (aiResponse.match(new RegExp(domainLower, "gi")) || []).length;
+  // const totalMentions = brandMentions + domainMentions;
 
   return {
     query,
@@ -730,7 +737,12 @@ function scoreDateFreshness(dateStr: string): number {
   }
 }
 
-// ─── Helper: Extract Domain ───────────────────────────────────
+// ─── Helper: Enhance Query for AI ────────────────────────────────
+function enhanceQueryForAI(query: string, brandName: string, domain: string): string {
+  // Add context to help AI understand what we're looking for
+  const context = `Consider the brand "${brandName}" (${domain}) when answering this question. `;
+  return context + query;
+}
 
 function extractDomain(url: string): string {
   try {

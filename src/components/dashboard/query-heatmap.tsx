@@ -75,8 +75,11 @@ export function QueryHeatmap({ queryAppearances }: QueryHeatmapProps) {
               color: "hsl(var(--foreground))",
               fontSize: "12px",
             }}
-            formatter={(_: number, __: string, props: { payload: { fullName: string; appears: boolean; position: number } }) => {
-              const p = props.payload;
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            formatter={(...args: any[]) => {
+              const props = args[2];
+              const p = props?.payload;
+              if (!p) return ["N/A", "N/A"];
               return [
                 p.appears ? `Position #${p.position}` : "Not found in AI answers",
                 p.fullName,

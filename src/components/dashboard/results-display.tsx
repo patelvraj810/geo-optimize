@@ -1,7 +1,7 @@
 "use client";
 
 import type { AnalysisResults } from "@/types";
-import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Eye, FileText, Link2, AlertTriangle, TrendingUp, CheckCircle2 } from "lucide-react";
 
@@ -31,6 +31,9 @@ function ScoreBar({ label, score, icon: Icon }: { label: string; score: number; 
           style={{ width: `${score}%` }}
         />
       </div>
+      <div className="text-xs text-muted-foreground text-right">
+        {score >= 70 ? "Excellent" : score >= 40 ? "Good" : "Needs Improvement"}
+      </div>
     </div>
   );
 }
@@ -56,6 +59,21 @@ export function ResultsDisplay({ geoScore, results }: ResultsDisplayProps) {
         ? "text-yellow-600 bg-yellow-50 dark:bg-yellow-950"
         : "text-red-600 bg-red-50 dark:bg-red-950";
 
+  // Calculate overall assessment
+  const getAssessment = () => {
+    if (geoScore >= 90) return "Exceptional - Industry leading AI visibility";
+    if (geoScore >= 80) return "Excellent - Strong AI search presence";
+    if (geoScore >= 70) return "Good - Solid AI visibility foundation";
+    if (geoScore >= 60) return "Fair - Some AI visibility gaps";
+    if (geoScore >= 50) return "Average - Significant improvement needed";
+    if (geoScore >= 40) return "Below Average - Major visibility issues";
+    if (geoScore >= 30) return "Poor - Minimal AI search presence";
+    return "Critical - Virtually invisible to AI search";
+  };
+
+  // Calculate high-priority recommendations
+  const highPriorityRecs = results.recommendations.filter(r => r.priority === "high");
+
   return (
     <div className="space-y-6">
       {/* Overall Score */}
@@ -65,6 +83,7 @@ export function ResultsDisplay({ geoScore, results }: ResultsDisplayProps) {
             <div>
               <p className="text-sm text-muted-foreground mb-1">Overall GEO Score</p>
               <h2 className="text-4xl font-bold">{geoScore}/100</h2>
+              <p className="text-sm text-muted-foreground mt-2">{getAssessment()}</p>
             </div>
             <div className={`h-20 w-20 rounded-full flex items-center justify-center ${overallColor}`}>
               <span className="text-2xl font-bold">{geoScore}</span>
@@ -82,6 +101,40 @@ export function ResultsDisplay({ geoScore, results }: ResultsDisplayProps) {
           <ScoreBar label="Visibility" score={results.visibility.score} icon={Eye} />
           <ScoreBar label="Content Quality" score={results.content.score} icon={FileText} />
           <ScoreBar label="Citations" score={results.citations.score} icon={Link2} />
+        </CardContent>
+      </Card>
+
+      {/* Key Insights */}
+      <Card>
+        <CardHeader>
+          <CardTitle className="text-lg">Key Insights</CardTitle>
+        </CardHeader>
+        <CardContent className="space-y-3">
+          <div className="flex items-center justify-between py-2 border-b last:border-0">
+            <span className="text-sm text-muted-foreground">Query Appearance Rate</span>
+            <span className="text-sm font-medium">
+              {results.visibility.queryAppearances.filter(q => q.appears).length}/{results.visibility.queryAppearances.length} 
+              ({Math.round((results.visibility.queryAppearances.filter(q => q.appears).length / results.visibility.queryAppearances.length) * 100)}%)
+            </span>
+          </div>
+          <div className="flex items-center justify-between py-2 border-b last:border-0">
+            <span className="text-sm text-muted-foreground">Average Position</span>
+            <span className="text-sm font-medium">
+              #{results.visibility.avgPosition || "N/A"}
+            </span>
+          </div>
+          <div className="flex items-center justify-between py-2 border-b last:border-0">
+            <span className="text-sm text-muted-foreground">Content Readability</span>
+            <span className="text-sm font-medium">
+              {results.content.readability}/100
+            </span>
+          </div>
+          <div className="flex items-center justify-between py-2 border-b last:border-0">
+            <span className="text-sm text-muted-foreground">Total Citations</span>
+            <span className="text-sm font-medium">
+              {results.citations.totalCitations}
+            </span>
+          </div>
         </CardContent>
       </Card>
 
@@ -123,6 +176,9 @@ export function ResultsDisplay({ geoScore, results }: ResultsDisplayProps) {
         <Card>
           <CardHeader>
             <CardTitle className="text-lg">Recommendations</CardTitle>
+            <CardDescription>
+              {highPriorityRecs.length} high priority, {results.recommendations.length - highPriorityRecs.length} total
+            </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
             {results.recommendations.map((rec, i) => {

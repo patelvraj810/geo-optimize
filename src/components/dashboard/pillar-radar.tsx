@@ -80,7 +80,8 @@ export function PillarRadar({ results, height = 280 }: PillarRadarProps) {
             color: "hsl(var(--foreground))",
             fontSize: "12px",
           }}
-          formatter={(value: number) => [`${value}/100`, "Score"]}
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          formatter={(value: any) => [`${value}/100`, "Score"]}
         />
       </RadarChart>
     </ResponsiveContainer>

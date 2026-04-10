@@ -1,4 +1,4 @@
-// ─── GEO Tool Types ───────────────────────────────────────────
+// ─── GEO Optimize Types ───────────────────────────────────────────
 
 export type Plan = "free" | "pro" | "enterprise";
 export type AnalysisStatus = "pending" | "running" | "complete" | "failed";
