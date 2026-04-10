@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { createClient } from "@/lib/supabase/server";
 import { EnhancedDashboard } from "@/components/dashboard/enhanced-dashboard";
 import { DashboardContent } from "@/components/dashboard/dashboard-content";
